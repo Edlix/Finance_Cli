@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+
+# Data file
+expenses.json
+
+# OS files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.user
